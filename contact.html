@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Контакти — ProServices</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">ProServices</a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="services.html">Послуги</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Зв'язатися з нами</h1>
+
+    <form action="#" method="post" class="contact-form" novalidate>
+      <label for="name">Ім'я
+        <input id="name" name="name" type="text" required minlength="2">
+      </label>
+      <label for="email">Email
+        <input id="email" name="email" type="email" required>
+      </label>
+      <label for="message">Повідомлення
+        <textarea id="message" name="message" required minlength="10"></textarea>
+      </label>
+      <button type="submit" class="btn">Відправити</button>
+    </form>
+
+    <section class="company-info">
+      <h2>Адреса</h2>
+      <address>м. Київ</address>
+      <p>+380 67 747 4090</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 ProServices</div>
+  </footer>
+</body>
+</html>
